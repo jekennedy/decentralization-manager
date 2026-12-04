@@ -1,0 +1,26 @@
+name: Verify Gitlinks on BitSafe SDKs
+
+on:
+  push:
+    branches: [verify/daml/gitlinks-sdk-compatibility]
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    if: github.repository == 'jekennedy/decentralization-manager'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        sdk: ['3.4.11', '3.5.1']
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+      - name: Install dpm as in the upstream workflow
+        run: curl -fsSL --retry 3 https://get.digitalasset.com/install/install.sh | sh
+      - name: Build with a local DAR and with its Gitlink
+        run: bash .github/scripts/verify-gitlinks.sh "${{ matrix.sdk }}"
