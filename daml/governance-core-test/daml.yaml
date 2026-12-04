@@ -9,7 +9,7 @@ dependencies:
 data-dependencies:
   - ../governance-action-v1/.daml/dist/governance-action-v1-0.1.0.dar
   - ../governance-core/.daml/dist/governance-core-v1-0.2.0.dar
-  - ../dars/splice-util-0.1.4.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-util-0.1.4.dar
   - ../dars/testlib-0.1.0.dar
 build-options:
   - --target=2.2

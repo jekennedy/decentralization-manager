@@ -7,11 +7,11 @@ dependencies:
   - daml-stdlib
 data-dependencies:
   - ../governance-action-v1/.daml/dist/governance-action-v1-0.1.0.dar
-  - ../dars/splice-wallet-0.1.18.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-wallet-0.1.18.dar
   # 0.1.19 exposes the concrete RewardCouponV2 that Delegation_Assign pins to.
-  - ../dars/splice-amulet-0.1.19.dar
-  - ../dars/splice-api-reward-assignment-v1-1.0.0.dar
-  - ../dars/splice-api-token-metadata-v1-1.0.0.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-amulet-0.1.19.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-api-reward-assignment-v1-1.0.0.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-api-token-metadata-v1-1.0.0.dar
 build-options:
   - --target=2.2
   - --ghc-option=-Wunused-binds

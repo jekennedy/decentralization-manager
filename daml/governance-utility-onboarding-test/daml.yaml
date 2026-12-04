@@ -14,10 +14,10 @@ data-dependencies:
   - ../governance-action-v1/.daml/dist/governance-action-v1-0.1.0.dar
   - ../governance-core/.daml/dist/governance-core-v1-0.2.0.dar
   - ../governance-utility-onboarding/.daml/dist/governance-utility-onboarding-v1-0.9.0.dar
-  - ../dars/splice-amulet-0.1.22.dar
-  - ../dars/splice-api-featured-app-v1-1.0.0.dar
-  - ../dars/splice-api-token-holding-v1-1.0.0.dar
-  - ../dars/splice-api-token-metadata-v1-1.0.0.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-amulet-0.1.22.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-api-featured-app-v1-1.0.0.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-api-token-holding-v1-1.0.0.dar
+  - git:github.com/canton-network/splice#9e496284681df7b5512cfeeed5e61958f4cbc427?path=daml/dars/splice-api-token-metadata-v1-1.0.0.dar
   - ../dars/splice-util-0.1.7.dar
   - ../dars/utility-commercials-v0-0.4.2.dar
   - ../dars/utility-credential-app-v0-0.4.3.dar
